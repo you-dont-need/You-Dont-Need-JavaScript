@@ -60,6 +60,7 @@ Please be aware that the demos may exhibit significant accessibility issues, suc
 - [Flipbook Storyboard](#flipbook-storyboard)
 - [Floating Label on Textfield](#floating-label-on-textfield)
 - [Floating Labels V2](#floating-labelv2)
+- [Floating Labels V3](#floating-labelv3)
 - [Font-Face (Latin)](#font-face-latin)
 - [Footer](#footer)
 - [Gradient Animation](#gradient-animation)
@@ -977,6 +978,16 @@ A pure CSS animation showcasing a dynamic night city scene with interactive view
 ## <a id="Floating-labelV2"></a>Floating-labelV2
 
 [<img src="images/Floatinglabel2.gif" height="230" title="Floating-labelV2">](https://im2.ezgif.com/tmp/ezgif-2-3297933621.gif)
+
+**[⬆ back to top](#quick-links)**
+
+---
+
+## <a id="floating-labelv3"></a>Floating Labels V3
+
+[Open the HTML5 validation and select example](Floating-Label-V3/index.html)
+
+A self-contained CSS-only floating-label demo with native form validation and select support.
 
 **[⬆ back to top](#quick-links)**
 

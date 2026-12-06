@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS-only floating labels with native validation</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      accent-color: #6750a4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(145deg, #ede9fe, #e0f2fe);
+      color: #1f2937;
+    }
+
+    main {
+      width: min(100%, 26rem);
+      padding: 2rem;
+      border-radius: 1.25rem;
+      background: #fff;
+      box-shadow: 0 1.5rem 4rem rgb(15 23 42 / 18%);
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.6rem;
+    }
+
+    p {
+      margin: 0 0 1.75rem;
+      color: #4b5563;
+      line-height: 1.5;
+    }
+
+    .field {
+      position: relative;
+      margin-block: 1.5rem;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 3.5rem;
+      padding: 1.25rem 0.85rem 0.55rem;
+      border: 1px solid #9ca3af;
+      border-radius: 0.65rem;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+    }
+
+    .field label {
+      position: absolute;
+      inset-block-start: 1rem;
+      inset-inline-start: 0.9rem;
+      padding-inline: 0.2rem;
+      color: #6b7280;
+      pointer-events: none;
+      transition: transform 150ms ease, color 150ms ease;
+      transform-origin: left center;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: 3px solid rgb(103 80 164 / 25%);
+      border-color: #6750a4;
+    }
+
+    .field input:focus + label,
+    .field input:not(:placeholder-shown) + label,
+    .field select:focus + label,
+    .field:has(select option:checked:not([value=""])) label {
+      color: #5b4595;
+      transform: translateY(-0.72rem) scale(0.78);
+    }
+
+    button {
+      width: 100%;
+      min-height: 3rem;
+      border: 0;
+      border-radius: 0.65rem;
+      background: #6750a4;
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #553d8d;
+    }
+
+    button:focus-visible {
+      outline: 3px solid #1f2937;
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .field label {
+        transition: none;
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: #111827;
+        color: #f9fafb;
+      }
+
+      main {
+        background: #1f2937;
+      }
+
+      p,
+      .field label {
+        color: #d1d5db;
+      }
+
+      .field input,
+      .field select {
+        border-color: #6b7280;
+      }
+
+      .field input:focus + label,
+      .field select:focus + label {
+        color: #c4b5fd;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Float without JavaScript</h1>
+    <p>Submit the form to use the browser's native required and email validation.</p>
+
+    <form>
+      <div class="field">
+        <input id="email" name="email" type="email" placeholder=" " autocomplete="email" required>
+        <label for="email">Email address</label>
+      </div>
+
+      <div class="field">
+        <select id="topic" name="topic" required>
+          <option value="" selected disabled></option>
+          <option value="question">Question</option>
+          <option value="feedback">Feedback</option>
+          <option value="support">Support</option>
+        </select>
+        <label for="topic">Topic</label>
+      </div>
+
+      <button type="submit">Send</button>
+    </form>
+  </main>
+</body>
+</html>
