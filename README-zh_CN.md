@@ -27,7 +27,7 @@
 1. [轮播](#Carousel)
 1. [复选框勾选计数](#Counter)
 1. [点击打开](#Flip)
-1. [深色模式/改變明暗](#DarkMode深色模式/改變明暗)
+1. [深色模式/改变明暗](#DarkMode)
 1. [文本框上的浮动标签](#Floating)
 1. [字体(拉丁)](#Font)
 1. [悬停/弹出窗口信息](#Info)
@@ -48,8 +48,8 @@
 1. [动态图像着色](#ImageColorizing)
 1. [涟漪效应](#RippleEffect)
 1. [响应计数器 # 显示不适合屏幕的物品](#ResponsiveItemShowcase)
-1. [Neumorphism风格的卡片设计](#neumorphism-card-design)
-1. [尤達寶寶動畫](#baby-yoda-animation-css)
+1. [Neumorphism风格的卡片设计](#NeumorphismCardDesign)
+1. [尤达宝宝动画](#babyYoda)
 
 
 ## <a id="Accordion"></a>手风琴 / 切换
@@ -94,7 +94,7 @@
 ***
 &nbsp;
 
-## <a id="DarkMode"></a>DarkMode深色模式/改變明暗
+## <a id="DarkMode"></a>DarkMode深色模式/改变明暗
 
 [<img src="images/darkmode.gif" title="Dark Mode - Day and nigth">](https://codepen.io/marcelesilv/pen/yLjrEzz)
 
@@ -302,7 +302,7 @@
 ***
 &nbsp;
 
-## <a id="babyYoda"></a>尤達寶寶動畫 CSS
+## <a id="babyYoda"></a>尤达宝宝动画 CSS
 
 [<img src="./images/babyYoda.jpg" title="Baby Yoda Animation">](https://codepen.io/marcelesilv/pen/qBeaOaw)
 
